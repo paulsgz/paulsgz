@@ -6,8 +6,6 @@
 
 Christian Paul Seguiza is a full-stack web developer and educational media publisher with a Bachelor of Science in Computer Science degree. He is the founder of an independent digital media platform delivering curiosity-driven science, human, space, and general knowledge articles to a global audience. 
 
-- 📫 How to reach me **christian.seguiza@yahoo.com**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/christian paul seguiza" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="christian paul seguiza" height="30" width="40" /></a>
