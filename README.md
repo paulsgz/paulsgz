@@ -1,16 +1,10 @@
 <h1 align="center">Hi 👋, I'm Paul</h1>
-<h3 align="center">Full-Stack Developer & Educational Media Publisher</h3>
+<h3 align="center">Full-Stack Web Developer & Educational Media Publisher</h3>
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=paulsgz&label=Profile%20views&color=0e75b6&style=flat" alt="paulsgz" /> </p>
 
-- 🔭 I’m currently working on **full-scale MERN stack projects**
-
-- 🌱 I’m currently learning **ReactJS**
-
-- 👯 I’m looking to collaborate on **web application projects**
-
-- 💬 Ask me about **working together.**
+Christian Paul Seguiza is a full-stack web developer and educational media publisher with a Bachelor of Science in Computer Science degree. He is the founder of an independent digital media platform delivering curiosity-driven science, human, space, and general knowledge articles to a global audience. 
 
 - 📫 How to reach me **christian.seguiza@yahoo.com**
 
