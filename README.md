@@ -6,7 +6,7 @@
 
 I am a Web Developer and Web Specialist with a Bachelor of Science in Computer Science from York University and over three years of experience building, optimizing, and operating production websites.
 
-My background includes custom WordPress development, PHP, JavaScript, HTML5, CSS3, web performance optimization, API integrations, and digital operations. My repositories showcase selected software and web development projects from my technical background.
+My background includes custom WordPress development, PHP, JavaScript, HTML5, CSS3, web performance optimization, API integrations, and digital operations.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
