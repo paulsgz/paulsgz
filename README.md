@@ -1,10 +1,12 @@
 <h1 align="center">Hi 👋, I'm Paul</h1>
-<h3 align="center">Full-Stack Web Developer & Educational Media Publisher</h3>
+<h3 align="center">Software & Web Developer | Web Specialist</h3>
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=paulsgz&label=Profile%20views&color=0e75b6&style=flat" alt="paulsgz" /> </p>
 
-Christian Paul Seguiza is a full-stack web developer and educational media publisher with a Bachelor of Science in Computer Science degree. He is the founder of an independent digital media platform delivering curiosity-driven science, human, space, and general knowledge articles to a global audience. 
+I am a Web Developer and Web Specialist with a Bachelor of Science in Computer Science from York University and over three years of experience building, optimizing, and operating production websites.
+
+My background includes custom WordPress development, PHP, JavaScript, HTML5, CSS3, web performance optimization, API integrations, and digital operations. My repositories showcase selected software and web development projects from my technical background.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
